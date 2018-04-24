@@ -1,6 +1,6 @@
 ### Docker Tags
 ____
-The following table shows the relationship between the **tag** name, **branch** name, **debian** version, **eclipse** version, and **php** version:  
+The following table shows the relationship between the **tag** name, **branch** name, **debian** version, **nodejs** version, and **eclipse** version:  
 
 <table>
   <thead>
@@ -8,51 +8,30 @@ The following table shows the relationship between the **tag** name, **branch** 
       <th colspan=5>Tags</th>
     </tr>
     <tr>
-      <th>docker</th>
-      <th>github</th>
-      <th>debian</th>
-      <th>eclipse</th>
-      <th>php</th>
+      <th>Docker Tag</th>
+      <th>GitHub Branch</th>
+      <th>Debian</th>
+      <th>debian-nodejs Tag</th>
+      <th>Eclipse Version</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td>latest</td>
+      <td>edge</td>
       <td>master</td>
       <td>9.4</td>
-      <td>eclipse-php-oxygen-3a</td>
-      <td>5.6.35</td>
+      <td>0.0.1</td>
+      <td>eclipse-javascript-oxygen-3a</td>
     </tr>
     <tr>
-      <td>1.0.3</td>
+      <td>0.0.1</td>
       <td>master</td>
       <td>9.4</td>
-      <td>eclipse-php-oxygen-3a</td>
-      <td>5.6.35</td>
+      <td>0.0.1</td>
+      <td>eclipse-javascript-oxygen-3a</td>
     </tr>
     <tr>
       <td colspan=5>&nbsp;</td>
-    </tr>
-    <tr>
-      <td>1.0.2</td>
-      <td>master</td>
-      <td>9.4</td>
-      <td>eclipse-php-oxygen-3a</td>
-      <td>5.6.35</td>
-    </tr>
-    <tr>
-      <td>1.0.1</td>
-      <td>master</td>
-      <td>9.4</td>
-      <td>eclipse-php-oxygen-3</td>
-      <td>5.6.35</td>
-    </tr>
-    <tr>
-      <td>1.0.0</td>
-      <td>master</td>
-      <td>9.4</td>
-      <td>eclipse-php-oxygen-2</td>
-      <td>5.6.35</td>
     </tr>
     <tr>
       <td colspan=5>&nbsp;</td>
