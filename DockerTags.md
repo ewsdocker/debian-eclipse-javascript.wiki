@@ -8,11 +8,11 @@ The following table shows the relationship between the **tag** name, **branch** 
       <th colspan=5>Tags</th>
     </tr>
     <tr>
-      <th>Docker Tag</th>
-      <th>GitHub Branch</th>
+      <th>Docker</th>
+      <th>GitHub</th>
       <th>Debian</th>
-      <th>debian-nodejs Tag</th>
-      <th>Eclipse Version</th>
+      <th>debian-nodejs</th>
+      <th>Eclipse</th>
     </tr>
   </thead>
   <tbody>
