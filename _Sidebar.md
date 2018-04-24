@@ -1,13 +1,12 @@
-[Home](https://github.com/ewsdocker/debian-eclipse-php/wiki)  
-[Quick Start](https://github.com/ewsdocker/debian-eclipse-php/wiki/QuickStart)  
+[Home](https://github.com/ewsdocker/debian-eclipse-javascript/wiki)  
+[Quick Start](https://github.com/ewsdocker/debian-eclipse-javascript/wiki/QuickStart)  
 ____  
-[About Php 5.6](https://github.com/ewsdocker/debian-eclipse-php/wiki/Php-5.6)  
-[Eclipse for Php](https://github.com/ewsdocker/debian-eclipse-php/wiki/Eclipse)  
-[Command Line Interface](https://github.com/ewsdocker/debian-eclipse-php/wiki/CommandLineInterface)  
-[Docker Tags](https://github.com/ewsdocker/debian-eclipse-php/wiki/DockerTags)  
+[Eclipse for JavaScript](https://github.com/ewsdocker/debian-eclipse-javascript/wiki/Eclipse)  
+[Command Line Interface](https://github.com/ewsdocker/debian-eclipse-javascript/wiki/CommandLineInterface)  
+[Docker Tags](https://github.com/ewsdocker/debian-eclipse-javascript/wiki/DockerTags)  
 ____  
-[GitHub Source](https://github.com/ewsdocker/debian-eclipse-php)  
-[Docker Image](https://hub.docker.com/r/ewsdocker/debian-eclipse-php/)  
+[GitHub Source](https://github.com/ewsdocker/debian-eclipse-javascript)  
+[Docker Image](https://hub.docker.com/r/ewsdocker/debian-eclipse-javascript/)  
 ____  
 
 
