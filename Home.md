@@ -17,13 +17,28 @@ ____
       <td colspan=4>&nbsp;</td>
     </tr>
     <tr>
+      <td><b>Edge</b></td>
+      <td>0.0.3</td>
+      <td>0.0.3</td>
+      <td>2018-04-29</td>
+    </tr>
+    <tr>
+      <td><b>0.0.3</b></td>
+      <td>0.0.3</td>
+      <td>0.0.3</td>
+      <td>2018-04-29</td>
+    </tr>
+    <tr>
+      <td colspan=4>&nbsp;</td>
+    </tr>
+    <tr>
       <td><b>Latest</b></td>
-      <td>latest</td>
+      <td>0.0.1</td>
       <td>0.0.1</td>
       <td>2018-04-24</td>
     </tr>
     <tr>
-      <td><b>Edge</b></td>
+      <td><b>0.0.1</b></td>
       <td>0.0.1</td>
       <td>0.0.1</td>
       <td>2018-04-24</td>

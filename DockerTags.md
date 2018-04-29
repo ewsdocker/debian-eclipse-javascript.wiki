@@ -20,18 +20,32 @@ The following table shows the relationship between the **tag** name, **branch** 
       <td>edge</td>
       <td>master</td>
       <td>9.4</td>
+      <td>0.0.2</td>
+      <td>4.7.3a (Oxygen 3a)</td>
+    </tr>
+    <tr>
+      <td>0.0.3</td>
+      <td>master</td>
+      <td>9.4</td>
+      <td>0.0.2</td>
+      <td>4.7.3a (Oxygen 3a)</td>
+    </tr>
+    <tr>
+      <td colspan=5>&nbsp;</td>
+    </tr>
+    <tr>
+      <td>latest</td>
+      <td>master</td>
+      <td>9.4</td>
       <td>0.0.1</td>
-      <td>eclipse-javascript-oxygen-3a</td>
+      <td>4.7.3a (Oxygen 3a)</td>
     </tr>
     <tr>
       <td>0.0.1</td>
       <td>master</td>
       <td>9.4</td>
       <td>0.0.1</td>
-      <td>eclipse-javascript-oxygen-3a</td>
-    </tr>
-    <tr>
-      <td colspan=5>&nbsp;</td>
+      <td>4.7.3a (Oxygen 3a)</td>
     </tr>
     <tr>
       <td colspan=5>&nbsp;</td>
