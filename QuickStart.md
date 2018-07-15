@@ -1,35 +1,35 @@
 ## Quick Start
 
-The information on this page has been tailored to get the **ewsdocker/debian-eclipse-php** container built as simply as possible.  
+The information on this page has been tailored to get the **ewsdocker/debian-eclipse-javascript** container built as simply as possible.  
 
 ____  
-### Downloading ewsdocker/debian-eclipse-php (optional)
-Although downloading the **ewsdocer/debian-eclipse-php** docker _image_ to the local docker _host_ is not required (it will be loaded automatically on the first run), it can be useful to pre-load the docker _image_ so there is no waiting when the need for the docker _container_ arises.  
+### Downloading ewsdocker/debian-eclipse-javascript (optional)
+Although downloading the **ewsdocer/debian-eclipse-javascript** docker _image_ to the local docker _host_ is not required (it will be loaded automatically on the first run), it can be useful to pre-load the docker _image_ so there is no waiting when the need for the docker _container_ arises.  
 
-    docker pull ewsdocker/debian-eclipse-php
+    docker pull ewsdocker/debian-eclipse-javascript
 
 will download the **latest** version to the docker _host_.  The following command
 
-    docker pull ewsdocker/debian-eclipse-php:1.0.2  
+    docker pull ewsdocker/debian-eclipse-javascript:0.0.5  
 
-will download the **1.0.2** version of the docker _image_.  
+will download the **0.0.5** version of the docker _image_.  
 ____  
 ### Installing the _Run_ script
-The following command will install the **debian-eclipse-php.run** script into the designated **/userbin** folder on the docker host:
+The following command will install the **debian-eclipse-javascript.run** script into the designated **/userbin** folder on the docker host:
 
-    docker run --rm -v ${HOME}/bin:/userbin ewsdocker/debian-eclipse-php /usr/local/bin/setup
+    docker run --rm -v ${HOME}/bin:/userbin ewsdocker/debian-eclipse-javascript /usr/local/bin/setup
 
 After the above command completes, the **run** script will be found in the user's **~/bin** directory.  
 ____  
-#### debian-eclipse-php.run  
+#### debian-eclipse-javascript.run  
 
 Assuming that the following volume definition 
 
     -v ${HOME}/bin:/userbin  
 
-as shown in the example above, the debian-eclipse-php.run script can be started with  
+as shown in the example above, the debian-eclipse-javascript.run script can be started with  
 
-    ~/bin/debian-eclips-php.run
+    ~/bin/debian-eclips-javascript.run
 
 The script is a sample and should be modified for personal use.  Refer to the discussion below.
 
@@ -40,8 +40,8 @@ The script is a sample and should be modified for personal use.  Refer to the di
                -v ${HOME}/.config/eclipse:/root \
                -v ${HOME}/docker:/workspace \
                -v /media/dev-2018/git:/source \
-               --name=debian-eclipse-php \
-           ewsdocker/debian-eclipse-php:latest  
+               --name=debian-eclipse-javascript \
+           ewsdocker/debian-eclipse-javascript:latest  
 
 ____  
 ### Mapping docker host resources to the docker container
@@ -143,7 +143,7 @@ It is important to keep the time and date on docker _host_ files that have been 
 
 ____  
 ### About the X11 Server / GUI Stack
-The **ewsdocker/debian-eclipse-php** image is built on the [EarthWalkSoftware/debian-base-gui](https://github.com/EarthWalkSoftware/debian-base-gui/wiki) docker image, which provides the **X11-Server** stack and several **GUI** system elements.  The **X11-Server** stack is configured in the _docker run_ command as follows:
+The **ewsdocker/debian-eclipse-javascript** image is built on the [EarthWalkSoftware/debian-base-gui](https://github.com/EarthWalkSoftware/debian-base-gui/wiki) docker image, which provides the **X11-Server** stack and several **GUI** system elements.  The **X11-Server** stack is configured in the _docker run_ command as follows:
 
     docker run -e DISPLAY=unix${DISPLAY} \
                -v /tmp/.X11-unix:/tmp/.X11-unix \
