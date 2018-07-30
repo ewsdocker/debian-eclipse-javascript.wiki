@@ -1,4 +1,5 @@
 ### Docker Tags
+
 ____
 
 The following table shows the relationship between the **Git Branch** name,  **Release Label** name, **Docker Tag** name, **Git Version**, **Eclipse IDE** version and **openjre** version:  

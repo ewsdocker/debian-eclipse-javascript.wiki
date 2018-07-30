@@ -24,6 +24,7 @@ For example, to connect to the container named <b>debian-eclipse-javascript-phot
 </ol>  
 
 ____  
+
 **Persisting Container Modifications**  
 
 The changes made to a running container are volatile, to say the least.  They will disappear the next time a **docker rm** is performed on the container, or if the container was created (_docker run_) with the **--rm** option, and it is exited.  
