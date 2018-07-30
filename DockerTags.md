@@ -1,54 +1,51 @@
 ### Docker Tags
 ____
-The following table shows the relationship between the **tag** name, **branch** name, **debian** version, **nodejs** version, and **eclipse** version:  
 
+The following table shows the relationship between the **Git Branch** name,  **Release Label** name, **Docker Tag** name, **Git Version**, **Eclipse IDE** version and **openjre** version:  
+
+<ul>
 <table>
   <thead>
     <tr>
-      <th colspan=5>Tags</th>
-    </tr>
-    <tr>
-      <th>Docker</th>
-      <th>GitHub</th>
-      <th>Debian</th>
-      <th>debian-openjre</th>
+      <th>Branch</th>
+      <th>Label</th>
+      <th>Tag</th>
+      <th>Version</th>
       <th>Eclipse</th>
+      <th>openjre</th>
     </tr>
   </thead>
   <tbody>
+    <tr><th colspan=6>&nbsp;&nbsp;</th></tr>
     <tr>
-      <td>edge</td>
-      <td>master</td>
-      <td>9.4</td>
-      <td>0.0.5</td>
-      <td>4.7.3a (Oxygen 3a)</td>
+      <td><b>photon</b></td>
+      <td>photon-9.5.5</td>
+      <td>photon-9.5.5</td>
+      <td>9.5.5</td>
+      <td>Photon R</td>
+      <td>9.5.2</td>
     </tr>
-    <tr><td colspan="4">&nbsp;</td></tr>
+    <tr><th colspan=6>&nbsp;&nbsp;</th></tr>
     <tr>
-      <td>0.0.5</td>
-      <td>master</td>
-      <td>9.4</td>
-      <td>0.0.5</td>
-      <td>4.7.3a (Oxygen 3a)</td>
+      <td><b>oxygen</b></td>
+      <td>oxygen-9.5.5</td>
+      <td>oxygen-9.5.5</td>
+      <td>9.5.5</td>
+      <td>Oxygen 3a</td>
+      <td>9.5.2</td>
     </tr>
-    <tr>
-      <td>0.0.3</td>
-      <td>master</td>
-      <td>9.4</td>
-      <td>0.0.3</td>
-      <td>4.7.3a (Oxygen 3a)</td>
-    </tr>
+    <tr><th colspan=6>&nbsp;</th></tr>
   </tbody>
 </table>  
+</ul>  
 
-**NOTES**:  
-  - The **highest numbered** Docker tag (e.g. - _2.0.0_) is the same as the Docker **latest** tag.  
-----
-## About Docker Tags  
-
-**docker pull** will pull the **latest** image by default.  The Docker **latest** tag is based on the GitHub **master** source, which is the development version, and quite possibly unstable.  Other Docker versions (or tags) can be selected on the Docker [Tags](https://hub.docker.com/r/ewsdocker/debian-eclipse-javascript/tags/) page; GitHub source tags can be selected in the **Branch** selection box.  
-
-The most stable Docker version is the 3-number tag (1.x.x, 2.x.x) which ends in a 0 (1.x.0, 2.x.0).  This is intended to be a stable base tag. Otherwise it is a patch to the base tag, and is designed to apply fixes or experimental features.  When the fixes / features are stable, the middle number is increased by 1 and the last number is reset to 0, indicating a stable version and a new base tag.  
 ____  
-[Command Line Interface&nbsp;&nbsp;<==&nbsp;&nbsp;BACK](https://github.com/ewsdocker/debian-eclipse-javascript/wiki/CommandLineInterface)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[NEXT&nbsp;&nbsp;==>  Home](https://github.com/ewsdocker/debian-eclipse-javascript/wiki)  
+**About Docker Tags**  
+
+**docker pull** will pull the **latest** image by default.  
+
+The Docker **edge** tag is based on the GitHub current branch development source and should be assumed to be **unstable**.  
+
+____  
+[Command Line Interface&nbsp;&nbsp;<==&nbsp;&nbsp;BACK](https://github.com/ewsdocker/debian-eclipse-cpp/wiki/CommandLineInterface)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[NEXT&nbsp;&nbsp;==>  Home](https://github.com/ewsdocker/debian-eclipse-cpp/wiki)  
 
