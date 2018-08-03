@@ -69,7 +69,6 @@ ____
       <td>Photon R</td>
       <td>9.5</td>
     </tr>
-    <tr><th colspan=6>&nbsp;&nbsp;</th></tr>
     <tr>
       <td><b>oxygen</b></td>
       <td>oxygen-9.5.5</td>

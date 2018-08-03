@@ -20,6 +20,14 @@ The following table shows the relationship between the **Git Branch** name,  **R
     <tr><th colspan=6>&nbsp;&nbsp;</th></tr>
     <tr>
       <td><b>photon</b></td>
+      <td>photon-edge</td>
+      <td>photon-edge</td>
+      <td>9.5.6</td>
+      <td>Photon R</td>
+      <td>9.5.2</td>
+    </tr>
+    <tr>
+      <td><b>photon</b></td>
       <td>photon-9.5.5</td>
       <td>photon-9.5.5</td>
       <td>9.5.5</td>
@@ -27,6 +35,14 @@ The following table shows the relationship between the **Git Branch** name,  **R
       <td>9.5.2</td>
     </tr>
     <tr><th colspan=6>&nbsp;&nbsp;</th></tr>
+    <tr>
+      <td><b>oxygen</b></td>
+      <td>oxygen-edge</td>
+      <td>oxygen-9.5.6</td>
+      <td>9.5.6</td>
+      <td>Oxygen 3a</td>
+      <td>9.5.2</td>
+    </tr>
     <tr>
       <td><b>oxygen</b></td>
       <td>oxygen-9.5.5</td>
