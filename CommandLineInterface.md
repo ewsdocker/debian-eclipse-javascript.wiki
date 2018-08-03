@@ -34,4 +34,4 @@ Performing a **docker commit** command on the running container will save the co
 ____  
 
 
-[Quick Start&nbsp;&nbsp;<==&nbsp;&nbsp;BACK](https://github.com/ewsdocker/debian-eclipse-javascript/wiki/QuickStart)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[NEXT&nbsp;&nbsp;==>&nbsp;&nbsp;Docker Tags](https://github.com/ewsdocker/debian-eclipse-javascript/wiki/DockerTags)  
+[Bleeding-edge Testing&nbsp;&nbsp;<==&nbsp;&nbsp;BACK](https://github.com/ewsdocker/debian-eclipse-javascript/wiki/EdgeTesting)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[NEXT&nbsp;&nbsp;==>&nbsp;&nbsp;Docker Tags](https://github.com/ewsdocker/debian-eclipse-javascript/wiki/DockerTags)  
