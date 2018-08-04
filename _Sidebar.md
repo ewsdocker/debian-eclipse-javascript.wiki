@@ -1,8 +1,8 @@
 [Home](https://github.com/ewsdocker/debian-eclipse-javascript/wiki)  
 ____  
 [Quick Start](https://github.com/ewsdocker/debian-eclipse-javascript/wiki/QuickStart)  
-[Eclipse for JavaScript](https://github.com/ewsdocker/debian-eclipse-javascript/wiki/Eclipse)  
 [Bleeding-edge Testing](https://github.com/ewsdocker/debian-eclipse-javascript/wiki/EdgeTesting)  
+[Eclipse for JavaScript](https://github.com/ewsdocker/debian-eclipse-javascript/wiki/Eclipse)  
 [Command-line Interface](https://github.com/ewsdocker/debian-eclipse-javascript/wiki/CommandLineInterface)  
 [Docker Tags](https://github.com/ewsdocker/debian-eclipse-javascript/wiki/DockerTags)  
 ____  
