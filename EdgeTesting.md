@@ -28,7 +28,7 @@ optional step (clean up the **docker images**):
 
 To create and run the container, run **Eclipse JavaScript photon-9.5.1** from the _Programming_ category of any desktop menu, or the following should work from the command-line:
 
-    ~/.local/bin/docker-deb-start-0.0.2 debian-eclipse-javascript:photon-9.5.1  
+    ~/.local/bin/debian-eclipse-javascript:photon-9.5.1  
 
 </ul>  
 
@@ -54,7 +54,7 @@ optional step (clean up the **docker images**):
 
 To create and run the container, run **Eclipse JavaScript oxygen-9.5.1** from the _Programming_ category of any desktop menu, or the following should work from the command-line:
 
-    ~/.local/bin/docker-deb-start-0.0.2 debian-eclipse-javascript:oxygen-9.5.1  
+    ~/.local/bin/debian-eclipse-javascript:oxygen-9.5.1  
 
 </ul>  
 
