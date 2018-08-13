@@ -48,34 +48,60 @@ ____
 **Current Release Versions.** 
  
 <ul>
-<table>
+<table border=1>
   <thead>
     <tr>
-      <th>Branch</th>
-      <th>Label</th>
-      <th>Tag</th>
-      <th>Version</th>
-      <th>Eclipse</th>
-      <th>debian</th>
+      <th>Docker Version</th>
+      <th>Git Branch</th>
+      <th>Git Tag</th>
+      <th>Eclipse Release</th>
+      <th>debian-openjre</th>
     </tr>
   </thead>
   <tbody>
-    <tr><th colspan=6>&nbsp;&nbsp;</th></tr>
+    <tr><th colspan=5>&nbsp;&nbsp;</th></tr>
     <tr>
-      <td><b>photon</b></td>
-      <td>photon-9.5.5</td>
-      <td>photon-9.5.5</td>
-      <td>9.5.5</td>
-      <td>Photon R</td>
-      <td>9.5</td>
+      <th>photon-edge</th>
+      <th><b>photon</b></th>
+      <th>9.5.7</th>
+      <th>Photon R</th>
+      <th>9.5.3</th>
     </tr>
     <tr>
-      <td><b>oxygen</b></td>
-      <td>oxygen-9.5.5</td>
-      <td>oxygen-9.5.5</td>
-      <td>9.5.5</td>
-      <td>Oxygen 3a</td>
-      <td>9.5</td>
+      <th>photon-9.5.6</th>
+      <th><b>photon</b></th>
+      <th>9.5.6</th>
+      <th>Photon R</th>
+      <th>9.5.3</th>
+    </tr>
+    <tr>
+      <th>photon-9.5.5</th>
+      <th><b>photon</b></th>
+      <th>9.5.5</th>
+      <th>Photon R</th>
+      <th>9.5.2</th>
+    </tr>
+    <tr><th colspan=5>&nbsp;&nbsp;</th></tr>
+    <tr>
+      <th>oxygen-edge</th>
+      <th><b>oxygen</b></th>
+      <th>9.5.7</th>
+      <th>Oxygen 3a</th>
+      <th>9.5.3</th>
+    </tr>
+    <tr>
+      <th>oxygen-9.5.6</th>
+      <th><b>oxygen</b></th>
+      <th>9.5.6</th>
+      <th>Oxygen 3a</th>
+      <th>9.5.3</th>
+    </tr>
+    <tr>
+      <th>oxygen-9.5.5</th>
+      <th><b>oxygen</b></th>
+      <th>9.5.5</th>
+      <th>Oxygen 3a</th>
+      <th>9.5.2</th>
     </tr>
     <tr><th colspan=6>&nbsp;</th></tr>
   </tbody>

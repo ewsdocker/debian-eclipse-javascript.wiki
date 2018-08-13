@@ -2,66 +2,68 @@
 
 ____
 
-The following table shows the relationship between the **Git Branch** name,  **Release Label** name, **Docker Tag** name, **Git Version**, **Eclipse IDE** version and **openjre** version:  
+The following table shows the relationship between the **Docker Tag** name, **Git Branch** name,  **Git Version**, **Eclipse IDE** version and **openjre** version:  
 
 <ul>
-<table>
+<table border=1>
   <thead>
     <tr>
-      <th>Branch</th>
-      <th>Label</th>
-      <th>Tag</th>
-      <th>Version</th>
-      <th>Eclipse</th>
-      <th>openjre</th>
+      <th>Docker Version</th>
+      <th>Git Branch</th>
+      <th>Git Tag</th>
+      <th>Eclipse Release</th>
+      <th>debian-openjre</th>
     </tr>
   </thead>
   <tbody>
-    <tr><th colspan=6>&nbsp;&nbsp;</th></tr>
+    <tr><th colspan=5>&nbsp;&nbsp;</th></tr>
     <tr>
-      <td><b>photon</b></td>
-      <td>photon-edge</td>
-      <td>photon-edge</td>
-      <td>9.5.6</td>
-      <td>Photon R</td>
-      <td>9.5.2</td>
+      <th>photon-edge</th>
+      <th><b>photon</b></th>
+      <th>9.5.7</th>
+      <th>Photon R</th>
+      <th>9.5.3</th>
     </tr>
     <tr>
-      <td><b>photon</b></td>
-      <td>photon-9.5.5</td>
-      <td>photon-9.5.5</td>
-      <td>9.5.5</td>
-      <td>Photon R</td>
-      <td>9.5.2</td>
-    </tr>
-    <tr><th colspan=6>&nbsp;&nbsp;</th></tr>
-    <tr>
-      <td><b>oxygen</b></td>
-      <td>oxygen-edge</td>
-      <td>oxygen-9.5.6</td>
-      <td>9.5.6</td>
-      <td>Oxygen 3a</td>
-      <td>9.5.2</td>
+      <th>photon-9.5.6</th>
+      <th><b>photon</b></th>
+      <th>9.5.6</th>
+      <th>Photon R</th>
+      <th>9.5.3</th>
     </tr>
     <tr>
-      <td><b>oxygen</b></td>
-      <td>oxygen-9.5.5</td>
-      <td>oxygen-9.5.5</td>
-      <td>9.5.5</td>
-      <td>Oxygen 3a</td>
-      <td>9.5.2</td>
+      <th>photon-9.5.5</th>
+      <th><b>photon</b></th>
+      <th>9.5.5</th>
+      <th>Photon R</th>
+      <th>9.5.2</th>
+    </tr>
+    <tr><th colspan=5>&nbsp;&nbsp;</th></tr>
+    <tr>
+      <th>oxygen-edge</th>
+      <th><b>oxygen</b></th>
+      <th>9.5.7</th>
+      <th>Oxygen 3a</th>
+      <th>9.5.3</th>
+    </tr>
+    <tr>
+      <th>oxygen-9.5.6</th>
+      <th><b>oxygen</b></th>
+      <th>9.5.6</th>
+      <th>Oxygen 3a</th>
+      <th>9.5.3</th>
+    </tr>
+    <tr>
+      <th>oxygen-9.5.5</th>
+      <th><b>oxygen</b></th>
+      <th>9.5.5</th>
+      <th>Oxygen 3a</th>
+      <th>9.5.2</th>
     </tr>
     <tr><th colspan=6>&nbsp;</th></tr>
   </tbody>
 </table>  
 </ul>  
-
-____  
-**About Docker Tags**  
-
-**docker pull** will pull the **latest** image by default.  
-
-The Docker **edge** tag is based on the GitHub current branch development source and should be assumed to be **unstable**.  
 
 ____  
 [Command Line Interface&nbsp;&nbsp;<==&nbsp;&nbsp;BACK](https://github.com/ewsdocker/debian-eclipse-cpp/wiki/CommandLineInterface)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[NEXT&nbsp;&nbsp;==>  Home](https://github.com/ewsdocker/debian-eclipse-javascript/wiki)  
