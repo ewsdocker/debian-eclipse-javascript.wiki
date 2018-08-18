@@ -11,29 +11,29 @@ The following scripts will download the the selected **ewsdocker/debian-eclipse-
 The <i>default</i> values will install all directories and contents in the <b>docker host</b> user's home directory (refer to <a href="#mapping">Mapping docker host resources to the docker container</a>, below).  
 
 <dl>
- <dt>ewsdocker/debian-eclipse-javascript:photon-9.5.6</dt><dd>
+ <dt>ewsdocker/debian-eclipse-javascript:9.5.7-photon</dt><dd>
   
     docker run --rm \
                -v ${HOME}/bin:/userbin \
                -v ${HOME}/.local:/usrlocal \
                -e LMS_BASE="${HOME}/.local" \
                -v ${HOME}/.config/docker:/conf \
-               -v ${HOME}/.config/docker/debian-eclipse-javascript-photon-9.5.6:/root \
-               --name=debian-eclipse-javascript-photon-9.5.60 \
-           ewsdocker/debian-eclipse-javascript:photon-9.5.6 lms-setup  
+               -v ${HOME}/.config/docker/debian-eclipse-javascript-9.5.7-photon:/root \
+               --name=debian-eclipse-javascript-9.5.7-photon0 \
+           ewsdocker/debian-eclipse-javascript:9.5.7-photon lms-setup  
 
   </dd>
  </dt>
- <dt>ewsdocker/debian-eclipse-javascript:oxygen-9.5.6</dt><dd>
+ <dt>ewsdocker/debian-eclipse-javascript:9.5.7-oxygen</dt><dd>
   
     docker run --rm \
                -v ${HOME}/bin:/userbin \
                -v ${HOME}/.local:/usrlocal \
                -e LMS_BASE="${HOME}/.local" \
                -v ${HOME}/.config/docker:/conf \
-               -v ${HOME}/.config/docker/debian-eclipse-javascript-oxygen-9.5.6:/root \
-               --name=debian-eclipse-javascript-oxygen-9.5.6 \
-           ewsdocker/debian-eclipse-javascript:oxygen-9.5.6 lms-setup  
+               -v ${HOME}/.config/docker/debian-eclipse-javascript-9.5.7-oxygen:/root \
+               --name=debian-eclipse-javascript-9.5.7-oxygen \
+           ewsdocker/debian-eclipse-javascript:9.5.7-oxygen lms-setup  
 
   </dd>
  </dt>
@@ -64,8 +64,8 @@ Assuming the values shown above, the following table shows the mapping of the <i
   </tr>
   <tr>
    <td>/root<br>&nbsp;</td>
-   <td>~/.config/docker/debian-eclipse-javascript-photon-9.5.6 or<br>
-       ~/.config/docker/debian-eclipse-javascript-oxygen-9.5.6
+   <td>~/.config/docker/debian-eclipse-javascript-9.5.7-photon or<br>
+       ~/.config/docker/debian-eclipse-javascript-9.5.7-oxygen
   </tr>
  </tbody>
 </table>
@@ -96,7 +96,7 @@ After running the above command script, and using the settings indicated, the do
 <ol>
  <li>the executable scripts have been copied to <b>~/bin</b>;</li>
  <li>the application desktop file(s) have been copied to <b>~/.local/share/applications</b>, and are availablie in any <i>task bar</i> menu;</li>
- <li>the associated <b>debian-eclipse-javascript-"branch"-"version"</b> executable script (shown below) will be found in <b>~/.local/bin</b>, and <i>should</i> be customized with proper local volume names;</li>
+ <li>the associated <b>debian-eclipse-javascript-"version"-"branch"</b> executable script (shown below) will be found in <b>~/.local/bin</b>, and <i>should</i> be customized with proper local volume names;</li>
 </ol> 
 
 ____  
@@ -105,7 +105,7 @@ ____
 
 
 <dl>
- <dt>ewsdocker/debian-eclipse-javascript:photon-9.5.6</dt><dd>
+ <dt>ewsdocker/debian-eclipse-javascript:9.5.7-photon</dt><dd>
   
     docker run -e DISPLAY=unix${DISPLAY} \
                -v /tmp/.X11-unix:/tmp/.X11-unix \
@@ -114,13 +114,13 @@ ____
                -v ${HOME}/source:/source \
                -v ${HOME}/workspace:/workspace \
                -v ${HOME}/git/ewsdocker:/project \
-               -v ${HOME}/.config/docker/debian-eclipse-javascript-photon-9.5.6:/root \
-               --name=debian-eclipse-javascript-photon-9.5.6 \
-          ewsdocker/debian-eclipse-javascript:photon-9.5.6  
+               -v ${HOME}/.config/docker/debian-eclipse-javascript-9.5.7-photon:/root \
+               --name=debian-eclipse-javascript-9.5.7-photon \
+          ewsdocker/debian-eclipse-javascript:9.5.7-photon  
 
   </dd>
  </dt>
- <dt>ewsdocker/debian-eclipse-javascript:oxygen-9.5.6</dt><dd>
+ <dt>ewsdocker/debian-eclipse-javascript:9.5.7-oxygen</dt><dd>
   
     docker run -e DISPLAY=unix${DISPLAY} \
                -v /tmp/.X11-unix:/tmp/.X11-unix \
@@ -129,9 +129,9 @@ ____
                -v ${HOME}/source:/source \
                -v ${HOME}/workspace:/workspace \
                -v ${HOME}/git/ewsdocker:/project \
-               -v ${HOME}/.config/docker/debian-eclipse-javascript-oxygen-9.5.6:/root \
-               --name=debian-eclipse-javascript-oxygen-9.5.6 \
-           ewsdocker/debian-eclipse-javascript:oxygen-9.5.6  
+               -v ${HOME}/.config/docker/debian-eclipse-javascript-9.5.7-oxygen:/root \
+               --name=debian-eclipse-javascript-9.5.7-oxygen \
+           ewsdocker/debian-eclipse-javascript:9.5.7-oxygen  
 
   </dd>
 </dl>
@@ -224,9 +224,9 @@ ____
 
 In order to persist the Eclipse application state, a location on the docker _host_ must be provided to store the necessary information.  This can be accomplished with the following volume option in the run command:
 
-    -v ${HOME}/.config/docker/debian-eclipse-javascript-"branch"-"version":/root  
+    -v ${HOME}/.config/docker/debian-eclipse-javascript-"version"-"branch":/root  
 
-Since the information is stored in the docker _container_ **/root** directory, this statement maps the user's **~/.config/docker/debian-eclipse-javascript-"branch"-"version"** docker _host_ directory to the **/root** directory in the docker _container_.  
+Since the information is stored in the docker _container_ **/root** directory, this statement maps the user's **~/.config/docker/debian-eclipse-javascript-"version"-"branch"** docker _host_ directory to the **/root** directory in the docker _container_.  
 ____  
 **Timestamps**  
 
