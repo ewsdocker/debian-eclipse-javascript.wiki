@@ -2,7 +2,7 @@
 
 ____
 
-The following table shows the relationship between the **Docker Tag** name, **Git Branch** name,  **Git Version**, **Eclipse IDE** version and **openjre** version:  
+The following table shows the relationship between the **Docker Version**, **Git Branch**,  **Git Tag**, **Eclipse IDE** version, and **debian-openjre** version:  
 
 <ul>
 <table border=1>
@@ -11,7 +11,7 @@ The following table shows the relationship between the **Docker Tag** name, **Gi
       <th>Docker Version</th>
       <th>Git Branch</th>
       <th>Git Tag</th>
-      <th>Eclipse Release</th>
+      <th>Eclipse IDE</th>
       <th>debian-openjre</th>
     </tr>
   </thead>
