@@ -14,9 +14,9 @@ To do this,
 
     docker exec -it debian-eclipse-javascript-"version"-"branch" /bin/bash  
 
-For example, to connect to the container named <b>debian-eclipse-javascript-9.5.7-photon</b>, the command would be  
+For example, to connect to the container named <b>debian-eclipse-javascript-9.5.8-photon</b>, the command would be  
 
-    docker exec -it debian-eclipse-javascript-9.5.7-photon /bin/bash
+    docker exec -it debian-eclipse-javascript-9.5.8-photon /bin/bash
 
   <li>When the startup has completed, a command prompt (<b>#</b>) will be presented.</li>  
   <li>The default user is <b>root</b>, and the default directory will be <b>/root</b> (which may have been re-mapped to a docker <i>host</i> folder by the docker <i>run</i> command).</li>  

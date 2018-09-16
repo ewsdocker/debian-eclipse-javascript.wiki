@@ -1,4 +1,4 @@
-### ewsdocker/debian-eclipse-javascript:9.5.7
+### ewsdocker/debian-eclipse-javascript:9.5.8
 
 **Eclipse IDE with JavaScript Development in a Debian image.**  
 
@@ -63,31 +63,31 @@ ____
     <tr>
       <th>edge-photon</th>
       <th><b>photon</b></th>
-      <th>9.5.8</th>
+      <th>9.5.9</th>
       <th>Photon R</th>
-      <th>10-jre-9.5.4</th>
+      <th>10-jre-9.5.5</th>
     </tr>
     <tr>
-      <th>9.5.7-photon</th>
+      <th>9.5.8-photon</th>
       <th><b>photon</b></th>
-      <th>9.5.7</th>
+      <th>9.5.8</th>
       <th>Photon R</th>
-      <th>9.5.3</th>
+      <th>10-jre-9.5.5</th>
     </tr>
     <tr><th colspan=5>&nbsp;&nbsp;</th></tr>
     <tr>
       <th>edge-oxygen</th>
       <th><b>oxygen</b></th>
-      <th>9.5.8</th>
+      <th>9.5.9</th>
       <th>Oxygen 3a</th>
-      <th>10-jre-9.5.4</th>
+      <th>10-jre-9.5.5</th>
     </tr>
     <tr>
-      <th>9.5.7-oxygen</th>
+      <th>9.5.8-oxygen</th>
       <th><b>oxygen</b></th>
-      <th>9.5.7</th>
+      <th>9.5.8</th>
       <th>Oxygen 3a</th>
-      <th>9.5.3</th>
+      <th>10-jre-9.5.5</th>
     </tr>
     <tr><th colspan=6>&nbsp;</th></tr>
   </tbody>
