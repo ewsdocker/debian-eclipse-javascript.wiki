@@ -19,7 +19,7 @@ The <i>default</i> values will install all directories and contents in the <b>do
                -e LMS_BASE="${HOME}/.local" \
                -v ${HOME}/.config/docker:/conf \
                -v ${HOME}/.config/docker/debian-eclipse-javascript-9.5.8-photon:/root \
-               --name=debian-eclipse-javascript-9.5.8-photon0 \
+               --name=debian-eclipse-javascript-9.5.8-photon \
            ewsdocker/debian-eclipse-javascript:9.5.8-photon lms-setup  
 
   </dd>
